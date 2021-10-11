@@ -1,0 +1,1 @@
+The subdomain [datafriday.gitgoingwithgit.com](https://datafriday.gitgoingwithgit.com/) points to the [`Git-Going-With-Git/Data-Fridays-Presentation`](https://github.com/Git-Going-With-Git/Data-Fridays-Presentation) repository's GitHub Page.
