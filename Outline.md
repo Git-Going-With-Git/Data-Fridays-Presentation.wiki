@@ -2,6 +2,11 @@
 
 ## What is Git?
 
+> Git is software for tracking changes in any set of files, usually used for coordinating work among programmers collaboratively..." -- Wikipedia
+
+* A file structure for logging the history of a software project
+* A set of tools for maintaining said file structure
+
 ## Git Terminology
 
 * commit
